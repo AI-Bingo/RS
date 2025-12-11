@@ -1,6 +1,6 @@
 # HDRO
 
-Download and extract the archive HDRO-main.zip.
+Download and extract the file HDRO-main.zip.
 
 Available code corresponding to our paper “Robust Multi-scenario Recommendation with Hierarchical Distributed Robust Optimization”
 
